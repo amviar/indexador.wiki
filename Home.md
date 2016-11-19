@@ -4,7 +4,7 @@
 
 # Roadmap
 
-![](https://github.com/amviar/indexador/raw/master/doc/images/roadmap.jpg)
+
 
 ## API
 
