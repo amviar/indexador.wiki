@@ -2,6 +2,10 @@
 
 ![](https://github.com/amviar/indexador/raw/master/doc/images/arquitectura.jpg)
 
+# Roadmap
+
+![](https://github.com/amviar/indexador/raw/master/doc/images/roadmap.jpg)
+
 ## API
 
 * Agregar contenido:
